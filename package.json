@@ -1,0 +1,18 @@
+{
+  "name": "ravenite",
+  "version": "1.0.0",
+  "description": "Backend for The Ravenite Homes",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+ "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
